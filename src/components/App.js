@@ -1,10 +1,11 @@
-import React, {Component, useState} from "react";
+import React from "react";
 import "./../styles/App.css";
+import Message from "./Message";
 
 function App() {
   return (
     <div id="main">
-      // Do not alter the main div
+     <Message/>
     </div>
   );
 }
